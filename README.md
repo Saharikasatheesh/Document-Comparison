@@ -2,19 +2,29 @@
 
 An AI-powered Document Intelligence application that automates the extraction, translation, and comparison of property details from legal documents and technical reports using Large Language Models (LLMs).
 
-## How This Project Helps
+# How This Project Helps
 
-This project helps streamline property document verification by automating the comparison of legal documents and technical reports. It reduces manual effort, minimizes human errors, identifies discrepancies in critical property details, and supports faster verification. It helps users identify mismatches in ownership, boundaries, address, and property extent, supporting fraud detection and informed decision-making.
+This project streamlines property document verification by automating the extraction, translation, and comparison of legal documents and technical reports. It reduces manual effort, minimizes human errors, and identifies discrepancies in critical property details such as ownership, boundaries, address, and extent.
+
+It also supports multilingual document processing for Indian Indic languages, enabling users to process vernacular property documents by detecting regional language content, performing language identification, and translating extracted text into English for standardized analysis and comparison. This helps improve accessibility, document verification, and fraud detection across diverse regional documents.
 
 ## Key Features
 
-- **Document Extraction:** Extracts relevant property information from uploaded documents.
-- **Document Comparison:** Compares ownership, boundaries, address, and property extent across legal and technical reports.
-- **Language Translation:** Detects vernacular documents and translates extracted content into English.
-- **LLM Integration:** Uses Google Vertex AI (Gemini 3.5 Flash) and Ollama (Gemma 3:12b-it-qat) for intelligent document analysis and information extraction.
-- **Prompt Engineering:** Uses structured prompts to identify relevant property details and improve extraction accuracy.
-- **Discrepancy Detection:** Applies rule-based validation to identify inconsistencies between documents.
-- **Automated Reporting:** Generates comparison summaries and conclusions based on extracted information.
+Document Extraction: Extracts relevant property information from uploaded documents.
+
+Document Comparison: Performs automated comparison of ownership, boundaries, address, and property extent.
+
+Indic Language Support: Processes vernacular documents across Indian languages using language detection and multilingual text processing.
+
+Language Translation: Translates extracted Indic language content into English for standardized document analysis.
+
+LLM Integration: Uses Google Vertex AI (Gemini 3.5 Flash) and Ollama (Gemma 3:12b-it-qat) for intelligent document analysis and information extraction.
+
+Prompt Engineering: Uses structured prompts to improve information extraction and LLM response accuracy.
+
+Discrepancy Detection: Applies rule-based validation to identify inconsistencies between documents.
+
+Automated Reporting: Generates comparison summaries, conclusions, and discrepancy reports.
 
 ## Tech Stack
 
