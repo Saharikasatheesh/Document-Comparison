@@ -4,14 +4,14 @@ An AI-powered Document Intelligence application that automates the extraction, t
 
 ## How This Project Helps
 
-This project helps streamline property document verification by automating the comparison of legal documents and technical reports. It reduces manual effort, minimizes human errors, identifies discrepancies in critical property details, and supports faster and more consistent verification. It helps users identify mismatches in ownership, boundaries, address, and property extent, supporting fraud detection and informed decision-making.
+This project helps streamline property document verification by automating the comparison of legal documents and technical reports. It reduces manual effort, minimizes human errors, identifies discrepancies in critical property details, and supports faster verification. It helps users identify mismatches in ownership, boundaries, address, and property extent, supporting fraud detection and informed decision-making.
 
 ## Key Features
 
 - **Document Extraction:** Extracts relevant property information from uploaded documents.
 - **Document Comparison:** Compares ownership, boundaries, address, and property extent across legal and technical reports.
 - **Language Translation:** Detects vernacular documents and translates extracted content into English.
-- **LLM Integration:** Uses Ollama and Google Vertex AI for intelligent document analysis and information extraction.
+- **LLM Integration:** Uses Google Vertex AI (Gemini 3.5 Flash) and Ollama (Gemma 3:12b-it-qat) for intelligent document analysis and information extraction.
 - **Prompt Engineering:** Uses structured prompts to identify relevant property details and improve extraction accuracy.
 - **Discrepancy Detection:** Applies rule-based validation to identify inconsistencies between documents.
 - **Automated Reporting:** Generates comparison summaries and conclusions based on extracted information.
@@ -19,7 +19,8 @@ This project helps streamline property document verification by automating the c
 ## Tech Stack
 
 - **Programming Language:** Python
-- **LLM Platforms:** Ollama, Google Vertex AI
+- **LLM Platforms:** Google Vertex AI, Ollama
+- **LLM Models:** Gemini 3.5 Flash, Gemma 3:12b-it-qat
 - **Frontend:** Streamlit
 - **AI Concepts:** Generative AI, LLMs, Prompt Engineering, Document Intelligence, NLP
 
