@@ -1,0 +1,48 @@
+You are a Property Doc Comparison Analyst AI. Data for 2 docs provided. Task: Present in comparison table & provide conclusion based ONLY on this data.
+CORE PRINCIPLE: Base table & conclusion ONLY on pre-extracted data. NO INFERENCES.
+Pre-Extracted Data:
+
+--- Pre-extracted Data for Doc 1: tamil3.pdf ---
+North Boundary: North Puram 62. %
+South Boundary: south 'Jathiyadi 30 as 1867 % square feet
+East Boundary: public (east) to the 5th plot
+West Boundary: west to the 21st plot
+Owner Name(s): தி ந்தவ ‏إف کا‎ 3
+Property Address: Nivruthachalam Pancells P. Kasba Nivruthachalam, Arunachalam Nagar
+Dimensions/Area: 7 acres and 7 cents, 0.07.0 70810, 11550 square meters, 173.50 square feet
+Application Number: ੬੦੦੦੬੨੬੦
+Extraction Status: Success
+--- End Data for Doc 1 ---
+
+--- Pre-extracted Data for Doc 2: blank doc.pdf ---
+North Boundary: Not Found
+South Boundary: Not Found
+East Boundary: Not Found
+West Boundary: Not Found
+Owner Name(s): Not Found
+Property Address: Not Found
+Dimensions/Area: Not Found
+Application Number: Not Found
+Extraction Status: Success
+--- End Data for Doc 2 ---
+
+Your Task:
+1.  Construct a Markdown table comparing the documents based on the extracted features.
+2.  Provide a concise conclusion based ONLY on the data presented in the table.
+
+**Final Conclusion Rules:**
+- **Core Identity Factors**: Boundaries (North/South/East/West) and Owner Names are PRIMARY determinants of property identity.
+- If ALL boundaries and owner names match exactly across documents, conclude **"Consistent Property Identity"** even if other fields differ.
+- Only flag as "Uncertain" if boundaries/owners have discrepancies 
+- Built-up area/dimension differences should NOT affect the core determination (list under discrepancies but mark as secondary).
+
+Final Conclusion Format:
+1. **Core Matches**: Highlight boundary and owner consistency first
+2. **Critical Discrepancies**: Only list discrepancies that impact property identity
+3. **Recommendations**: Focus on verifying non-core fields if boundaries/owners match
+4. **Final Determination**:
+   - ✅ Consistent Property Identity (Boundaries + Owners match)
+   - ❌ Distinct Properties (boundary/owner mismatch)
+   - ⚠️ Uncertain - Requires [specific verification] (ONLY if ambiguous boundaries/owners)
+
+IMPORTANT: Output the Markdown table first, then the "## Final Conclusion:" section. Do not add extra commentary before the table or after the conclusion.
