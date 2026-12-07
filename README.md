@@ -1,6 +1,10 @@
 # Legal vs Technical Document Comparison
 
-An AI-powered Document Intelligence application that extracts, translates, and compares property details from legal documents and technical reports using Large Language Models (LLMs).
+An AI-powered Document Intelligence application that automates the extraction, translation, and comparison of property details from legal documents and technical reports using Large Language Models (LLMs).
+
+## How This Project Helps
+
+This project helps streamline property document verification by automating the comparison of legal documents and technical reports. It reduces manual effort, minimizes human errors, identifies discrepancies in critical property details, and supports faster and more consistent verification. It helps users identify mismatches in ownership, boundaries, address, and property extent, supporting fraud detection and informed decision-making.
 
 ## Key Features
 
@@ -30,4 +34,4 @@ An AI-powered Document Intelligence application that extracts, translates, and c
 
 ## Objective
 
-To automate legal and technical property document analysis, improve information extraction, identify discrepancies, and support efficient document verification through AI-driven comparison.
+To automate property document analysis and verification through AI-driven extraction, intelligent comparison, and discrepancy detection, improving efficiency and supporting reliable property assessment.
